@@ -45,7 +45,7 @@ The glaring issue is of course the text direction question, but that is now subj
 
 ## Text direction
 
-_JSON-LD does not currently handle text directions due to the defficiencies of RDF. See [separate discussion](https://w3c.github.io/rdf-dir-literal/) that MAY lead to a possible solution, albeit possibly in a later version of JSON-LD only. The answers below are answered WITH THE ASSUMPTION that a separate `@direction` is introduced (now or later) alongside `@language`_
+_JSON-LD does not currently handle text directions due to the defficiencies of RDF. See [separate discussion](https://w3c.github.io/rdf-dir-literal/) that MAY lead to a possible solution, albeit possibly in a later version of JSON-LD only. The answers below are answered WITH THE ASSUMPTION that a separate `@direction` is introduced (now or later) alongside `@language`._
 
 ### Basic requirements
 1. [x] <a class="self" href="#dir_paragraphs">​</a>It must be possible to indicate base direction for each individual paragraph-level item of natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_paragraphs">more</a>
@@ -62,8 +62,8 @@ _JSON-LD does not currently handle text directions due to the defficiencies of R
 
 ### Handling direction in markup
 1. [x] <a class="self" href="#bidi_whole_res">​</a>The spec should  indicate how to define a default base direction for the resource as a whole, ie. set the overall base direction. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_whole_res">more</a>
-1. [ ] <a class="self" href="#bidi_res_default">​</a>The default base direction, in the absence of other information, should be LTR. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_res_default">more</a>
-    - _can be defined alongside `@direction`, currently it isn't. However, it is not clear whether it should be done: there is a difference, in RDF, between a plain string and a `langString`, and this difference must be maintained in JSON-LD, too_
+1. [X] <a class="self" href="#bidi_res_default">​</a>The default base direction, in the absence of other information, should be LTR. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_res_default">more</a>
+    - _can be defined alongside `@direction`, just like `@language`._
 1. [x] <a class="self" href="#bidi_block_change">​</a>The content author must be able to indicate parts of the text where the base direction changes. At the block level, this should be achieved using attributes or metadata, and should not rely on Unicode control characters.
     - _This can only be done using `rdf:HTML`. JSON-LD does not provide information inside a literal_
 1. [x] <a class="self" href="#bidi_block_auto">​</a>It must be possible to also set the direction for content fragments to <code class="kw" translate="no">auto</code>. This means that the base direction will be determined by examining the content itself.
@@ -91,7 +91,7 @@ _JSON-LD does not currently handle text directions due to the defficiencies of R
 
 _For the whole section: JSON-LD does not, and should not, provide means to specify the "internals" of Literal and the way receiving applications handle Literals. (Using `rdf:HTML`, if necessary, can be used for this, but that is not a matter of JSON-LD. This makes all the points in this section not applicable._
 
-1. [ ] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
+1. [x] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
     - _JSON-LD cannot make asuumption or requirements on the receiving application; in this case it "just" transfers data._
 1. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
 1. [x] <a class="self" href="#bidi_inline_rli">​</a>If users use Unicode bidirectional control characters, the isolating RLI/LRI/FSI with PDI characters must be supported by the application and recommended (rather than RLE/LRE with PDF) by the spec.
