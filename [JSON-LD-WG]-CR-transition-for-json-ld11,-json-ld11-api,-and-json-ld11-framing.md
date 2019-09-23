@@ -2,7 +2,7 @@
 - JSON-LD 1.1
     - Editor's draft: https://w3c.github.io/json-ld-syntax/
     - Expected publication date: @@@@
-- JSON-LD 1.1 API
+- JSON-LD 1.1 Processing Algorithms and API
     - Editor's draft: https://w3c.github.io/json-ld-api/
     - Expected publication date: @@@@
 - JSON-LD 1.1 Framing
@@ -11,12 +11,12 @@
 
 # Abstract
 - JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#abstract
-- JSON-LD 1.1 API: https://w3c.github.io/json-ld-api/#abstract
+- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/#abstract
 - JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#abstract
 
 # Status
 - JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#sotd
-- JSON-LD 1.1 API: https://w3c.github.io/json-ld-api/#sotd
+- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/#sotd
 - JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#sotd
 
 # Link to group's decision to request transition
@@ -38,7 +38,7 @@ None.
 - JSON-LD 1.1
    - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/yyys74xg
    - Same as above, but included closed issues: https://tinyurl.com/y5tgxj2u
-- JSON-LD 1.1 API
+- JSON-LD 1.1 Processing Algorithms and API
    - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
    - Same as above, but included closed issues: https://tinyurl.com/y3hssblp
 - JSON-LD 1.1 Framing
