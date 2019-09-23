@@ -15,7 +15,6 @@
 - JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#abstract
 
 # Status
-[TODO: copy the status of the document or link to it]
 - JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#sotd
 - JSON-LD 1.1 API: https://w3c.github.io/json-ld-api/#sotd
 - JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#sotd
