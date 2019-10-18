@@ -23,6 +23,11 @@
 [TODO: eg minutes, CfC in GitHub, email]
 
 # Changes
+
+- Changes to JSON-LD Syntax [since 1.0](https://w3c.github.io/json-ld-syntax/#changes-from-10) [since CG final report](https://w3c.github.io/json-ld-syntax/#changes-from-cg)
+- Changes to JSON-LD API [since 1.0](https://w3c.github.io/json-ld-api/#changes-since-1-0-recommendation-of-16-january-2014) [since CG final report](https://w3c.github.io/json-ld-api/#changes-from-cg)
+- Changes to JSON-LD Framing [since 1.0 draft](https://w3c.github.io/json-ld-framing/#changes-since-1-0-draft-of-30-august-2012) [since CG final report](https://w3c.github.io/json-ld-framing/#changes-from-cg)
+
 [TODO: focus on substantive changes]
 
 # Requirements satisfied
