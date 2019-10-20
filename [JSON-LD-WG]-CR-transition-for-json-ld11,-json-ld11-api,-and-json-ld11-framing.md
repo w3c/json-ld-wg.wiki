@@ -29,8 +29,6 @@
 - Changes to JSON-LD Framing [since 1.0 draft](https://w3c.github.io/json-ld-framing/#changes-since-1-0-draft-of-30-august-2012) [since CG final report](https://w3c.github.io/json-ld-framing/#changes-from-cg)
 
 
-[TODO: focus on substantive changes]
-
 # Requirements satisfied
 [TODO: references to requirements]
 
