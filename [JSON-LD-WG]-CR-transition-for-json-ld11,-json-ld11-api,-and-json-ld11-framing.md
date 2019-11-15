@@ -54,7 +54,7 @@ None.
 
 # Implementation
 
-There is a (draft) [implementation report](https://w3c.github.io/json-ld-api/reports/) with pointers to all the tests (and instructions on how to submit implementation reports). Tests prepared for each feature of JSON-LD (some tests are covering more than one); see also the separate [test documentation](https://w3c.github.io/json-ld-api/tests/fromRdf-manifest#tli02). 
+There is a (draft) [implementation report](https://w3c.github.io/json-ld-api/reports/) with pointers to all the tests (and instructions on how to submit implementation reports). Tests prepared for each feature of JSON-LD (some tests are covering more than one); see also the separate [test documentation](https://w3c.github.io/json-ld-api/tests/manifest). 
 
 The exit criteria is that each feature (i.e., each test) must be passed by at least two, independent implementations. The WG intends to leave the CR duration open for a minimum of 3 months after the publication of the CR.
 
