@@ -20,7 +20,8 @@
 - JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#sotd
 
 # Link to group's decision to request transition
-[TODO: eg minutes, CfC in GitHub, email]
+
+- WG resolution on call: https://www.w3.org/2018/json-ld-wg/Meetings/Minutes/2019/2019-11-15-json-ld#resolution4
 
 # Changes
 
