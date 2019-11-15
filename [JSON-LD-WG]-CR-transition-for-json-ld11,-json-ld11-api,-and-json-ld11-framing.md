@@ -1,13 +1,13 @@
 # Document title, URLs, estimated publication date
 - JSON-LD 1.1
     - Editor's draft: https://w3c.github.io/json-ld-syntax/
-    - Expected publication date: @@@@
+    - Expected publication date: 2019-12-10
 - JSON-LD 1.1 Processing Algorithms and API
     - Editor's draft: https://w3c.github.io/json-ld-api/
-    - Expected publication date: @@@@
+    - Expected publication date: 2019-12-10
 - JSON-LD 1.1 Framing
     - Editor's draft: https://w3c.github.io/json-ld-framing/
-    - Expected publication date: @@@@
+    - Expected publication date: 2019-12-10
 
 # Abstract
 - JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#abstract
