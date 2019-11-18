@@ -37,16 +37,21 @@ We have tracked our requirements in Github using issues.
 - JSON-LD 1.1
   - Total: 179 issues, mostly editorial change tracking.
   - [21 Satisfied Requirements](https://github.com/w3c/json-ld-syntax/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Asatisfied)
-  - [19 Won't Fix](https://github.com/w3c/json-ld-syntax/issues?q=is%3Aissue+sort%3Acreated-asc+label%3Aspec%3Awontfix)
-  - [Deferred for Future Work](https://github.com/w3c/json-ld-syntax/issues?q=is%3Aissue+sort%3Acreated-asc+defer+label%3Adefer-future-version)
+  - [19 Rejected](https://github.com/w3c/json-ld-syntax/issues?q=is%3Aissue+sort%3Acreated-asc+label%3Aspec%3Awontfix) - These issues were invalid, out of scope for the work, or proposals that were discussed and rejected.
+  - [3 Deferred for Future Work](https://github.com/w3c/json-ld-syntax/issues?q=is%3Aissue+sort%3Acreated-asc+defer+label%3Adefer-future-version)
 
 - JSON-LD 1.1 API
-  - 
+  - Total: 71 Issues, mostly editorial change tracking
+  - [12 Satisfied Requirements](https://github.com/w3c/json-ld-api/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Asatisfied)
+  - [4 Won't Fix][https://github.com/w3c/json-ld-api/issues?q=is%3Aissue+sort%3Acreated-asc+label%3Awontfix]
+  - [3 Deferred for Future Work](https://github.com/w3c/json-ld-api/issues?q=is%3Aissue+is%3Aopen+label%3Adefer-future-version)
 
 - JSON-LD 1.1 Framing
-
+ - Total: 30 issues, as always mostly editorial and questions
+ - [9 Satisfied Requirements](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Asatisfied)
+ - [2 Won't Fix](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Aspec%3Awontfix)
+ - [3 Deferred for Future Work](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aopen+label%3Adefer-future-version)
  
-
 
 # Dependencies met (or not)
 None.
