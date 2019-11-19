@@ -47,10 +47,10 @@ We have tracked our requirements in Github using issues.
   - [3 Deferred for Future Work](https://github.com/w3c/json-ld-api/issues?q=is%3Aissue+is%3Aopen+label%3Adefer-future-version)
 
 - JSON-LD 1.1 Framing
- - Total: 30 issues, as always mostly editorial and questions
- - [9 Satisfied Requirements](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Asatisfied)
- - [2 Won't Fix](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Aspec%3Awontfix)
- - [3 Deferred for Future Work](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aopen+label%3Adefer-future-version)
+  - Total: 30 issues, as always mostly editorial and questions
+  - [9 Satisfied Requirements](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Asatisfied)
+  - [2 Won't Fix](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+label%3Aspec%3Awontfix)
+  - [3 Deferred for Future Work](https://github.com/w3c/json-ld-framing/issues?q=is%3Aissue+is%3Aopen+label%3Adefer-future-version)
  
 
 # Dependencies met (or not)
