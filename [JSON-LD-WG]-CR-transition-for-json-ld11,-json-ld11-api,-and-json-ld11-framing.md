@@ -1,23 +1,23 @@
 # Document title, URLs, estimated publication date
 - JSON-LD 1.1
-    - Editor's draft: https://w3c.github.io/json-ld-syntax/
+    - Editor's draft: https://w3c.github.io/json-ld-syntax/?specStatus=CR&publishDate=2019-12-10
     - Expected publication date: 2019-12-10
 - JSON-LD 1.1 Processing Algorithms and API
-    - Editor's draft: https://w3c.github.io/json-ld-api/
+    - Editor's draft: https://w3c.github.io/json-ld-api/?specStatus=CR&publishDate=2019-12-10
     - Expected publication date: 2019-12-10
 - JSON-LD 1.1 Framing
-    - Editor's draft: https://w3c.github.io/json-ld-framing/
+    - Editor's draft: https://w3c.github.io/json-ld-framing/?specStatus=CR&publishDate=2019-12-10
     - Expected publication date: 2019-12-10
 
 # Abstract
-- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#abstract
-- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/#abstract
-- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#abstract
+- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/?specStatus=CR&publishDate=2019-12-10#abstract
+- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/?specStatus=CR&publishDate=2019-12-10#abstract
+- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/?specStatus=CR&publishDate=2019-12-10#abstract
 
 # Status
-- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#sotd
-- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/#sotd
-- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#sotd
+- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/?specStatus=CR&publishDate=2019-12-10#sotd
+- JSON-LD 1.1 Processing Algorithms and API: https://w3c.github.io/json-ld-api/?specStatus=CR&publishDate=2019-12-10#sotd
+- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/?specStatus=CR&publishDate=2019-12-10#sotd
 
 # Link to group's decision to request transition
 
