@@ -79,7 +79,7 @@ There is a (draft) [implementation report](https://w3c.github.io/json-ld-api/rep
 
 The exit criteria is that each feature (i.e., each test) must be passed by at least two, independent implementations. The WG intends to leave the CR duration open for a minimum of 3 months after the publication of the CR.
 
-At the moment, members of the Working Groups are actively involved in different implementations in Ruby, Javascript, Python, and TypeScript (the latter is a streaming JSON-LD parser). The WG expects all four of them to submit test results. The group is also actively reaching out to implementers to find implementations in Java, C/C++, and possibly Rust. 
+At the moment, members of the Working Groups are actively involved in different implementations in Ruby, Javascript, Python, and TypeScript (the latter is a streaming JSON-LD parser). The WG expects all four of them to submit test results. We also know about a Java implementations being worked on. The group is also actively reaching out to implementers to find implementations in C/C++ and possibly Rust. 
 
 Note that the test suite and the implementation aim to cover the _full_ JSON-LD 1.1, i.e., including the JSON-LD 1.0 features.
 
